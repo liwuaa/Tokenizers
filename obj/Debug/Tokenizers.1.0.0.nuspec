@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Tokenizers</id>
+    <version>1.0.0</version>
+    <authors>Tokenizers</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Microsoft.ML.OnnxRuntime" version="1.18.0" exclude="Build,Analyzers" />
+        <dependency id="System.Numerics.Tensors" version="10.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Text.Json" version="8.0.0" exclude="Build,Analyzers" />
+        <dependency id="Tokenizers.HuggingFace" version="2.21.4" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\liwu\Desktop\Tokenizers\bin\Debug\net8.0\Tokenizers.runtimeconfig.json" target="lib\net8.0\Tokenizers.runtimeconfig.json" />
+    <file src="C:\Users\liwu\Desktop\Tokenizers\bin\Debug\net8.0\Tokenizers.dll" target="lib\net8.0\Tokenizers.dll" />
+  </files>
+</package>

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "K4U07lh6/Nk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\liwu\\Desktop\\Tokenizers\\Tokenizers.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\liwu\\.nuget\\packages\\google.protobuf\\3.32.0\\google.protobuf.3.32.0.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\microsoft.ml.onnxruntime\\1.18.0\\microsoft.ml.onnxruntime.1.18.0.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\microsoft.ml.onnxruntime.managed\\1.18.0\\microsoft.ml.onnxruntime.managed.1.18.0.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\system.io.pipelines\\10.0.1\\system.io.pipelines.10.0.1.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\system.numerics.tensors\\10.0.1\\system.numerics.tensors.10.0.1.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\system.text.encodings.web\\10.0.1\\system.text.encodings.web.10.0.1.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\system.text.json\\10.0.1\\system.text.json.10.0.1.nupkg.sha512",
+    "C:\\Users\\liwu\\.nuget\\packages\\tokenizers.huggingface\\2.21.4\\tokenizers.huggingface.2.21.4.nupkg.sha512"
+  ],
+  "logs": []
+}
